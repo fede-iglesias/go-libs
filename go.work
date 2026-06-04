@@ -1,0 +1,12 @@
+go 1.25
+
+// Workspace for personal reusable Go packages.
+// Each subdir has its own go.mod; tagged independently as <pkg>/vX.Y.Z.
+//
+// Packages will be added here as they are extracted from kt:
+// - upgrade (yunkara-pattern state machine + adapters)
+// - store (atomic write + flock)
+// - frontmatter (YAML round-trip)
+// - snapshots (tar.gz engine)
+// - importer (D-7 2-phase LLM protocol)
+// - hooks (Claude Code hooks framework)
